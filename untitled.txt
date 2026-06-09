@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Love Page</title>
+<style>
+body{
+    background: linear-gradient(45deg,#ff7e5f,#feb47b);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+button{
+    padding:15px 35px;
+    margin:10px;
+    border:none;
+    border-radius:30px;
+    font-size:20px;
+}
+#yes{
+    background:#ff1493;
+    color:white;
+}
+#no{
+    background:white;
+}
+</style>
+</head>
+<body>
+
+<h1>Will you forever be mine?<br>JHINUK 💖</h1>
+<p>From: SHIHAB 💌</p>
+
+<button id="yes" onclick="yes()">Yes 💕</button>
+<button id="no">No 😏</button>
+
+<script>
+function yes(){
+    alert("I Love You ❤️");
+}
+
+const noBtn = document.getElementById("no");
+
+noBtn.addEventListener("mouseover",()=>{
+    noBtn.style.position="absolute";
+    noBtn.style.left=Math.random()*80+"%";
+    noBtn.style.top=Math.random()*80+"%";
+});
+</script>
+
+</body>
+</html>
